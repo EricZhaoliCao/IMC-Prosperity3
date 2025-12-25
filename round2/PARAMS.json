@@ -1,0 +1,14 @@
+{
+    "SPREAD_1": {
+        "default_spread_mean": 48,
+        "spread_std_window": 20,
+        "target_position": 15,
+        "zscore_threshold": 13
+    },
+    "SPREAD_2": {
+        "default_spread_mean": 30,
+        "spread_std_window": 100,
+        "zscore_threshold": 15,
+        "target_position": 50
+    }
+}
